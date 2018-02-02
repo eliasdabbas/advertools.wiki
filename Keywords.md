@@ -53,6 +53,11 @@ Some shortcomings / todos:
 a. In the final table, you can easily make a few search and replaces in the ad group column.
 b. Don't change it! This might be a good idea if you want more granular control / analysis over your keywords.
 
+2. Keyword ordering: the function currently returns all the permutations of the words (order is important, 'buy books' and 'books buy' are two different keywords). Last year Google announced that order is not important now. This might not be the case with most other platforms, so it might make sense to keep it. 
+Another proper solution would be to add a new parameter to the function, checking whether or not order is important, and accordingly returning the permutations, or the combinations. 
+
+
+
 
 
 
