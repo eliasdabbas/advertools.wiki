@@ -1,0 +1,1 @@
+Structure, direction, and plans for handling ads.
