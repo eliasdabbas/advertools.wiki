@@ -1,0 +1,1 @@
+Direction and plans for content analysis functionality. 
