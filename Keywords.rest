@@ -21,14 +21,16 @@ As a result, your real task is to come up with the main words (usually around 30
 
 Now that your task is mainly focused on generating 30-40 words, you can think much more strategically and you don't have to worry about implementation headaches. 
 
-### Main benefits: 
+--------------
+Main benefits: 
+--------------
 - efficiency especially in trying new approaches, or adding new products
 - consistency: once you have the same keyword template across all your ad groups, then it becomes easy to compare which ones work and which don't
 - completeness (almost): once you have brainstormed all the words that you can think of, then they will be there for all the products. You can / should always use phrase match for discovery, so as not to restrict yourself, and sometimes modified broad match. 
 
 
 ### Code:
-There is currently one function for generating keywords based on the above approach `kw_generate`. Its name starts with the meaningful prefix, and is clear that it's about creating the keywords as opposed to discovering them.
+There is currently one function for generating keywords based on the above approach ``kw_generate``. Its name starts with the meaningful prefix, and is clear that it's about creating the keywords as opposed to discovering them.
 
 #### Parameters: 
 * products: a list of products / services that you have
